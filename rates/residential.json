@@ -3,8 +3,8 @@
   "baseChargeUsd": 18.50,
   "tiers": [
     { "upToGallons": 3000, "perThousandUsd": 4.25 },
-    { "upToGallons": 8000, "perThousandUsd": 5.60 },
-    { "upToGallons": 15000, "perThousandUsd": 7.10 },
+    { "upToGallons": 8000, "perThousandUsd": 5.85 },
+    { "upToGallons": 15000, "perThousandUsd": 5.40 },
     { "upToGallons": null, "perThousandUsd": 9.35 }
   ]
 }
