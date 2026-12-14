@@ -1,0 +1,9 @@
+# Default owner for everything in this repository
+*                            @coronationcareer-spec
+
+# Rates tables and their validator: Rates $ Billing owner
+/rates/                      @coronationcareer-spec
+/scripts/check-rates.js      @coronationcareer-spec
+
+# CI and repository configuration: platform owner
+/.github/                    @coronationcareer-spec
